@@ -1,0 +1,84 @@
+{
+  "sentences": [
+    {
+      "sentence": "I want to learn English.",
+      "attribute": "Infinitives"
+    },
+    {
+      "sentence": "She likes to read books.",
+      "attribute": "Infinitives"
+    },
+    {
+      "sentence": "He gets up early to catch the bus.",
+      "attribute": "Infinitives"
+    },
+    {
+      "sentence": "We plan to visit Beijing.",
+      "attribute": "Infinitives"
+    },
+    {
+      "sentence": "My mother asks me to clean my room.",
+      "attribute": "Infinitives"
+    },
+    {
+      "sentence": "It is important to study hard.",
+      "attribute": "Infinitives"
+    },
+    {
+      "sentence": "I have a lot of homework to do.",
+      "attribute": "Infinitives"
+    },
+    {
+      "sentence": "Swimming is good for our health.",
+      "attribute": "Gerunds"
+    },
+    {
+      "sentence": "I enjoy listening to music.",
+      "attribute": "Gerunds"
+    },
+    {
+      "sentence": "He is good at playing basketball.",
+      "attribute": "Gerunds"
+    },
+    {
+      "sentence": "Reading books makes me happy.",
+      "attribute": "Gerunds"
+    },
+    {
+      "sentence": "She finishes doing her homework.",
+      "attribute": "Gerunds"
+    },
+    {
+      "sentence": "Thank you for helping me.",
+      "attribute": "Gerunds"
+    },
+    {
+      "sentence": "My hobby is drawing pictures.",
+      "attribute": "Gerunds"
+    },
+    {
+      "sentence": "The sleeping baby is very cute.",
+      "attribute": "Participles"
+    },
+    {
+      "sentence": "The boy standing there is my brother.",
+      "attribute": "Participles"
+    },
+    {
+      "sentence": "The running water is very cold.",
+      "attribute": "Participles"
+    },
+    {
+      "sentence": "The broken window needs repair.",
+      "attribute": "Participles"
+    },
+    {
+      "sentence": "The book written by Tom is interesting.",
+      "attribute": "Participles"
+    },
+    {
+      "sentence": "The excited students are talking.",
+      "attribute": "Participles"
+    }
+  ]
+}
